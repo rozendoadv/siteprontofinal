@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.rozendoadv.com.br/</loc></url>
-  <url><loc>https://www.rozendoadv.com.br/#atuacao</loc></url>
-  <url><loc>https://www.rozendoadv.com.br/#sobre</loc></url>
-  <url><loc>https://www.rozendoadv.com.br/#contato</loc></url>
+  <url><loc>https://www.rozendoadv.com.br/</loc><lastmod>2025-11-03</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.rozendoadv.com.br/#atuacao</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#sobre</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#contato</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#direito-imobiliario</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#direito-veicular</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#direito-bancario</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#planos-saude</loc><lastmod>2025-11-03</lastmod></url>
+  <url><loc>https://www.rozendoadv.com.br/#recursos-detran</loc><lastmod>2025-11-03</lastmod></url>
 </urlset>

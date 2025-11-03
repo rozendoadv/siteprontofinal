@@ -12,8 +12,278 @@
 <meta property="og:url" content="https://www.rozendoadv.com.br/" />
 <meta property="og:image" content="/og-image.jpg" />
 <link rel="icon" href="/favicon.ico" />
+<style>
+:root{--bg:#0B1C2E;--text:#F8FAFC;--muted:rgba(255,255,255,.75);--card:rgba(255,255,255,.06);--card-b:#ffffff1a;--accent:#F47A1F;--accent2:#F99B3E;}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica Neue,Arial}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(120%) blur(6px);background:rgba(11,28,46,.7);border-bottom:1px solid #ffffff14}
+.row{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo-img{height:36px;width:auto;display:inline-block;vertical-align:middle}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-title{font-weight:700;letter-spacing:.2px}
+.badge{display:block;font-size:11px;color:var(--muted)}
+.title-gradient{background-image:linear-gradient(to right,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.link-gradient{background-image:linear-gradient(to right,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;transition:filter .2s ease}
+.link-gradient:hover{filter:brightness(1.1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:10px 16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:#fff;font-size:14px;line-height:1;white-space:nowrap;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn-wa{background:var(--accent);border-color:transparent}
+.btn-wa:hover{filter:brightness(.92)}
+.hero{position:relative}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(1000px 500px at 10% 10%,rgba(244,122,31,.18),transparent 60%),radial-gradient(800px 400px at 90% 10%,rgba(255,255,255,.06),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px;padding:64px 0}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.2fr .8fr;padding:96px 0}}
+.card{background:var(--card);border:1px solid var(--card-b);border-radius:16px;padding:18px}
+.card.atendimento{max-width:420px;margin:0 auto;text-align:left}
+.list{font-size:14px;color:var(--text)}
+.list li{margin:6px 0}
+.grid{display:grid;gap:16px}
+.grid-areas{grid-template-columns:repeat(1,minmax(0,1fr))}
+@media(min-width:700px){.grid-areas{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid-areas{grid-template-columns:repeat(3,1fr)}}
+.footer{border-top:1px solid #ffffff14;padding:18px 0;color:rgba(255,255,255,.8);font-size:14px}
+.footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fab{position:fixed;right:20px;bottom:20px;height:56px;width:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:var(--accent);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.fab:hover{transform:translateY(-1px)}
+.frase-impacto{display:inline-block;font-size:18px;font-weight:600;letter-spacing:.2px;opacity:.98;background-image:linear-gradient(to right,var(--accent),var(--accent2));background-size:100% 2px;background-repeat:no-repeat;background-position:0 100%;padding-bottom:2px}
+</style>
 </head>
 <body>
-<p>Versão final Rozendo Advocacia — www.rozendoadv.com.br</p>
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <div class="row">
+      <a href="#inicio" class="brand">
+        <img class="logo-img" src="/logo.svg" alt="Rozendo Advocacia — logomarca" onerror="this.style.display='none'" />
+        <div>
+          <div class="brand-title">Rozendo Advocacia</div>
+          <span class="badge">Desde 2012</span>
+        </div>
+      </a>
+      <div style="display:flex;gap:16px;align-items:center">
+        <a class="link-gradient" href="#atuacao">Áreas</a>
+        <a class="link-gradient" href="#sobre">Sobre</a>
+        <a class="link-gradient" href="#contato">Contato</a>
+        <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-grid">
+    <div>
+      <h1 class="title-gradient" style="font-size:40px;line-height:1.1;margin:0">Rozendo Advocacia</h1>
+      <div style="margin-top:6px"><span class="badge">Desde 2012</span></div>
+      <p style="margin-top:16px;opacity:.95;max-width:680px">Um escritório de Advocacia atuando com solidez e credibilidade desde 2012 de forma estratégica em Direito Civil, do Consumidor, Família, Imobiliário, Detran, além de Previdenciário — sempre com foco em resultados práticos e atendimento ágil em todo o Brasil.</p>
+      <p class="frase-impacto">“seu direito é a nossa responsabilidade”</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+        <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa">Fale agora</a>
+        <a href="#atuacao" class="btn">Áreas de atuação</a>
+      </div>
+    </div>
+    <div>
+      <div class="card atendimento">
+        <strong>Atendimento Imediato</strong>
+        <ul class="list" style="margin-top:10px">
+          <li>• Avaliação inicial gratuita e sem compromisso</li>
+          <li>• Envio de documentos pelo WhatsApp ou e-mail</li>
+          <li>• Contrato digital e assinatura eletrônica</li>
+        </ul>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px">
+          <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa">Quero falar agora</a>
+          <a href="mailto:rozendoadv@hotmail.com" class="btn" rel="noopener noreferrer">Enviar um e-mail</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section id="atuacao" style="padding:56px 0;border-top:1px solid #ffffff14">
+  <div class="container">
+    <h2 class="title-gradient" style="font-size:30px;margin-bottom:18px">Áreas de Atuação</h2>
+    <div class="grid grid-areas">
+      <a href="#civil-consumidor" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito Civil e do Consumidor</strong>
+        <p style="opacity:.95;font-size:14px">Negativação indevida • Descontos indevidos • TOI e energia/água/internet (cortes e refaturamento) • RMC/Cartão consignado (desconto em benefício ou folha) • Busca e apreensão • Juros abusivos • Contas canceladas com saldo, sem prévio aviso • Penhoras de diversas espécies • Direito Imobiliário: ações de despejo, contratos de aluguel, defesa de posse e propriedade, leilões</p>
+      </a>
+      <a href="#negativacao" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Negativação Indevida</strong>
+        <p style="opacity:.95;font-size:14px">Indenização • Exclusão do débito • Tutela de urgência</p>
+      </a>
+      <a href="#toi" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">TOI / Energia Elétrica</strong>
+        <p style="opacity:.95;font-size:14px">Anulação de TOI • Refaturamento • Danos morais • Cortes de energia, água, internet e gás</p>
+      </a>
+      <a href="#rmc" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Consumidor — RMC e Consignado</strong>
+        <p style="opacity:.95;font-size:14px">Cancelamento • Repetição de indébito • Cessação de descontos</p>
+      </a>
+      <a href="#familia" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito de Família</strong>
+        <p style="opacity:.95;font-size:14px">Divórcio e partilha • Guarda, visitação e alimentos • Execução de pensão • Inventário</p>
+      </a>
+      <a href="#previdenciario" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito Previdenciário</strong>
+        <p style="opacity:.95;font-size:14px">Aposentadorias • BPC/LOAS • Revisões e restabelecimentos • Direitos da Pessoa Autista (TEA) — BPC/LOAS, isenções e prioridade legal</p>
+      </a>
+      <a href="#direito-imobiliario" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito Imobiliário</strong>
+        <p style="opacity:.95;font-size:14px">Ações de despejo • Defesa de posse e propriedade • Penhora e leilões • Contratos de aluguéis • Revisões e cobranças</p>
+      </a>
+      <a href="#direito-veicular" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito sobre Veículo</strong>
+        <p style="opacity:.95;font-size:14px">Defesa em ações de busca e apreensão • Juros abusivos • Acordo • Resgate de veículo apreendido de forma irregular</p>
+      </a>
+      <a href="#direito-bancario" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Direito Bancário</strong>
+        <p style="opacity:.95;font-size:14px">Dívidas • Cobranças indevidas • Compras não reconhecidas</p>
+      </a>
+      <a href="#planos-saude" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Planos de Saúde</strong>
+        <p style="opacity:.95;font-size:14px">Ausência de cobertura • Negativa de atendimento</p>
+      </a>
+      <a href="#recursos-detran" class="card" style="text-decoration:none">
+        <strong class="title-gradient" style="display:block;margin-bottom:8px">Recursos DETRAN</strong>
+        <p style="opacity:.95;font-size:14px">Lei Seca • Cassação • Multas • Licenciamentos • Transferências • Outros</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DETALHES -->
+<section style="padding:40px 0;border-top:1px solid #ffffff14">
+  <div class="container grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+    <div id="civil-consumidor" class="card">
+      <strong class="title-gradient">Direito Civil e do Consumidor</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Atendimento especializado. Estratégia processual, provas robustas e pedidos bem fundamentados.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="negativacao" class="card">
+      <strong class="title-gradient">Negativação Indevida</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Remoção de restrições indevidas e indenização por danos morais e materiais.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="toi" class="card">
+      <strong class="title-gradient">TOI / Energia Elétrica</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Anulação de TOI irregular, refaturamento e indenização por cortes de energia, água, internet e gás.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="rmc" class="card">
+      <strong class="title-gradient">Consumidor — RMC e Consignado</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Cancelamento de descontos, restituição em dobro e revisão contratual.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="familia" class="card">
+      <strong class="title-gradient">Direito de Família</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Divórcio, partilha, guarda, alimentos, execução de pensão e inventário.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="previdenciario" class="card">
+      <strong class="title-gradient">Direito Previdenciário</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Aposentadorias, BPC/LOAS, revisões e direitos da pessoa autista (TEA).</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="direito-imobiliario" class="card">
+      <strong class="title-gradient">Direito Imobiliário</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Ações de despejo, defesa de posse e propriedade, penhora e leilões, contratos de aluguéis, revisões e cobranças.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="direito-veicular" class="card">
+      <strong class="title-gradient">Direito sobre Veículo</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Defesa em ações de busca e apreensão, revisão de juros abusivos, negociação de acordo e resgate de veículo apreendido de forma irregular.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="direito-bancario" class="card">
+      <strong class="title-gradient">Direito Bancário</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Defesa em dívidas, cobranças indevidas e compras não reconhecidas, com foco em restituição e reparação de danos.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="planos-saude" class="card">
+      <strong class="title-gradient">Planos de Saúde</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Ações por ausência de cobertura e negativa de atendimento, inclusive tutela de urgência para procedimentos essenciais.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+    <div id="recursos-detran" class="card">
+      <strong class="title-gradient">Recursos DETRAN</strong>
+      <p style="opacity:.95;font-size:14px;margin-top:8px">Lei Seca, cassação, multas, licenciamentos, transferências e outros procedimentos administrativos.</p>
+      <a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="btn btn-wa" style="margin-top:12px">Quero orientação</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" style="padding:56px 0;border-top:1px solid #ffffff14">
+  <div class="container" style="display:grid;gap:24px;grid-template-columns:1fr">
+    <h2 class="title-gradient" style="font-size:30px">Sobre o Escritório</h2>
+    <p style="opacity:.95;max-width:900px">Fundado e liderado pelo advogado André Rozendo, o escritório integra técnica, experiência e comunicação clara. Nosso compromisso é oferecer soluções jurídicas eficazes, com foco na prevenção de riscos, reparação de danos e recuperação de créditos para pessoas físicas e pequenas empresas.</p>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="padding:56px 0;border-top:1px solid #ffffff14">
+  <div class="container" style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+    <div class="card">
+      <strong>Celular / WhatsApp</strong>
+      <p style="margin-top:6px"><a class="link-gradient" href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer">(21) 99890-7542</a></p>
+    </div>
+    <div class="card">
+      <strong>E‑mail</strong>
+      <p style="margin-top:6px"><a class="link-gradient" href="mailto:rozendoadv@hotmail.com">rozendoadv@hotmail.com</a></p>
+    </div>
+    <div class="card">
+      <strong>Instagram</strong>
+      <p style="margin-top:6px"><a class="link-gradient" href="https://instagram.com/rozendoadvocacia" target="_blank" rel="noreferrer">@rozendoadvocacia</a></p>
+    </div>
+    <div class="card">
+      <strong>Facebook</strong>
+      <p style="margin-top:6px"><a class="link-gradient" href="https://www.facebook.com/share/1EK4E1xThY/?mibextid=wwXIfr" target="_blank" rel="noreferrer">facebook.com/rozendo.advocacia</a></p>
+    </div>
+    <div class="card">
+      <strong>Site oficial</strong>
+      <p style="margin-top:6px"><a class="link-gradient" href="https://www.rozendoadv.com.br" target="_blank" rel="noreferrer">www.rozendoadv.com.br</a></p>
+    </div>
+    <div class="card">
+      <strong>Endereço</strong>
+      <p style="margin-top:6px;opacity:.9">Atendimento Digital em todo o Brasil • Rio de Janeiro/RJ</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAB WhatsApp -->
+<a href="https://wa.me/5521998907542?text=Ol%C3%A1%20Rozendo%20Advocacia!%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noreferrer" class="fab" aria-label="Abrir WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true">
+    <path d="M20.52 3.48A11.94 11.94 0 0 0 12.06 0C5.51 0 .2 5.31.2 11.85c0 2.09.55 4.13 1.6 5.94L0 24l6.4-1.73a11.78 11.78 0 0 0 5.66 1.46h.01c6.55 0 11.86-5.31 11.86-11.86 0-3.17-1.24-6.15-3.41-8.33Z" opacity="0"></path>
+    <path d="M16.44 12.86c-.27-.13-1.59-.79-1.84-.88-.24-.09-.42-.13-.6.13-.18.26-.69.87-.84 1.05-.15.18-.32.2-.58.06-.27-.13-1.11-.41-2.11-1.32-.78-.7-1.31-1.54-1.47-1.8-.16-.26-.02-.4.12-.54.12-.11.27-.29.41-.43.14-.14.18-.24.27-.42.09-.18.05-.32-.02-.45-.06-.13-.6-1.44-.83-1.98-.22-.52-.43-.45-.6-.45h-.52c-.18 0-.45.06-.69.33-.24.26-.92.9-.92 2.2 0 1.3.95 2.54 1.08 2.7.14.18 1.85 2.84 4.47 3.86.63.27 1.12.43 1.51.56.63.2 1.21.17 1.67.1.51-.08 1.58-.65 1.8-1.27.22-.63.22-1.16.15-1.27-.07-.11-.24-.17-.51-.3Z"></path>
+  </svg>
+</a>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div>© <span id="y"></span> Rozendo Advocacia • www.rozendoadv.com.br</div>
+    <div>OAB/RJ — Atuação em todo o Brasil (atendimento digital)</div>
+  </div>
+</footer>
+
+<script>
+  // Ano atual no rodapé
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // Suporte a rotas antigas e novas âncoras
+  (function(){
+    try{
+      var p = location.pathname.replace(/^\\/+/, '');
+      if(p && document.getElementById(p)){
+        document.getElementById(p).scrollIntoView({ behavior:'smooth', block:'start' });
+      }
+    }catch(e){ console.warn('[route-map] erro:', e); }
+  })();
+</script>
 </body>
 </html>
